@@ -1,0 +1,80 @@
+.auth-layout {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background: #f5f7fb;
+} /* تنسيق الهيكل الخارجي لصفحات التسجيل */
+.auth-layout-wrapper {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f8fafc;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+/* البانل الجانبي الترحيبي */
+.auth-sidebar-panel {
+  flex: 1;
+  background: linear-gradient(135deg, #1e3a8a 0%, #0d9488 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  padding: 2rem;
+  text-align: center;
+}
+
+.auth-sidebar-panel h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.auth-sidebar-panel p {
+  font-size: 1.15rem;
+  opacity: 0.9;
+  max-width: 400px;
+  line-height: 1.6;
+}
+
+/* القسم الرئيسي الذي يحتوي على نموذج الدخول (LoginForm) */
+.auth-main-content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+/* تجاوب الشاشات (تعديل التصميم ليناسب الهواتف) */
+@media (max-width: 768px) {
+  .auth-layout-wrapper {
+    flex-direction: column;
+  }
+
+  .auth-sidebar-panel {
+    display: none; /* إخفاء القسم الجانبي في الموبايل لتركيز مساحة الشاشة على النموذج */
+  }
+}
+
+.auth-layout__background {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
+  opacity: 0.15;
+}
+
+.auth-layout__content {
+  position: relative;
+  width: min(420px, 90vw);
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 24px 80px rgba(15, 23, 42, 0.12);
+}

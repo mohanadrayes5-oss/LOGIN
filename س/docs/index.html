@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>معاينة المكونات المستقلة</title>
+
+    <!-- استدعاء ملفات الـ CSS المستقلة لكل مكون من مجلداته الخاصة -->
+    <link rel="stylesheet" href="components/Layouts/AuthLayout.css" />
+    <link
+      rel="stylesheet"
+      href="features/auth/containers/LoginForm/LoginForm.css"
+    />
+    <link
+      rel="stylesheet"
+      href="features/auth/components/EmailBox/EmailBox.css"
+    />
+    <link
+      rel="stylesheet"
+      href="features/auth/components/PasswordBox/PasswordBox.css"
+    />
+    <link
+      rel="stylesheet"
+      href="features/auth/components/LoginButton/LoginButton.css"
+    />
+    <link
+      rel="stylesheet"
+      href="features/auth/components/RegisterButton/RegisterButton.css"
+    />
+  </head>
+  <body>
+    <!-- هيكل الواجهة المبني بالمكونات المعزولة -->
+    <div class="auth-layout-wrapper">
+      <!-- مكون الهيكل الجانبي (AuthLayout) -->
+      <div class="auth-sidebar-panel">
+        <h1>مرحباً بك في تطبيقنا</h1>
+        <p>كل ما تحتاجه في مكان واحد وبأمان تام.</p>
+      </div>
+
+      <!-- المكون الرئيسي (LoginForm) -->
+      <main class="auth-main-content">
+        <div class="login-form-container">
+          <div class="form-header">
+            <h2 class="form-title">تسجيل الدخول</h2>
+          </div>
+
+          <form onsubmit="event.preventDefault()">
+            <!-- مكون حقل البريد (EmailBox) -->
+            <div class="email-box-container">
+              <label class="email-label">البريد الإلكتروني</label>
+              <input
+                type="email"
+                class="email-input"
+                placeholder="name@example.com"
+                required
+              />
+            </div>
+
+            <!-- مكون حقل كلمة المرور (PasswordBox) -->
+            <div class="password-box-container">
+              <label class="password-label">كلمة المرور</label>
+              <div class="password-input-wrapper">
+                <input
+                  type="password"
+                  class="password-input"
+                  placeholder="••••••••"
+                  required
+                />
+              </div>
+            </div>
+
+            <!-- مكون زر الدخول (LoginButton) -->
+            <button type="submit" class="login-button">تسجيل الدخول</button>
+          </form>
+
+          <hr class="form-divider" />
+
+          <!-- مكون زر إنشاء حساب (RegisterButton) -->
+          <button type="button" class="register-button">إنشاء حساب جديد</button>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
